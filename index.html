@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kylie Lam | Finance, strategy and table tennis</title>
+<meta name="description" content="Kylie Lam studies Business and Economics at UC Berkeley Haas, works in investment banking, private equity and growth strategy, and played table tennis for the USA National Team.">
+<meta name="theme-color" content="#111210">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kylie Lam">
+<meta property="og:description" content="From Team USA to M&amp;A. Finance, strategy and a playable ping-pong table.">
+<!-- After the site is live, change this to the full address, e.g. https://yoursite.com/assets/share.jpg -->
+<meta property="og:image" content="assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <button class="btn ink" id="menuBtn" type="button" aria-haspopup="dialog"><i class="lines" aria-hidden="true"></i>Menu</button>
+  <a class="logo" href="#top" aria-label="Kylie Lam, back to top"><span>Kylie</span><span>Lam</span></a>
+  <a class="btn red" href="#contact">Get in touch</a>
+</header>
+
+<dialog id="menu" class="menu" aria-label="Menu">
+  <button class="btn paper" id="menuClose" type="button">Close</button>
+  <nav aria-label="Sections">
+    <a href="#experience">Experience</a>
+    <a href="#play">Play a game</a>
+    <a href="#trophies">Trophy shelf</a>
+    <a href="#about">Off the clock</a>
+    <a href="#travel">Travel</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</dialog>
+
+<main id="main">
+
+  <!-- HERO ------------------------------------------------------------- -->
+  <section class="hero" id="top" aria-label="Introduction">
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="hero-meta">
+      <p>San Francisco Bay Area</p>
+      <p>Business &amp; Economics @ UC Berkeley Haas</p>
+    </div>
+    <div class="hero-copy">
+      <h1 class="display" aria-label="From Team USA to M&amp;A"><span class="ln" aria-hidden="true"><b>From</b> <b>Team</b> <b>USA</b></span><span class="ln line-text" aria-hidden="true"><b>to</b> <b>M&amp;A</b></span></h1>
+      <div class="hero-foot">
+        <p id="intro"></p>
+        <div class="row">
+          <a class="btn paper" href="#experience">Experience</a>
+          <a class="btn glass" href="#about">About and interests</a>
+          <a class="btn glass" href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATEMENT -------------------------------------------------------- -->
+  <section class="statement wrap" aria-label="How I work">
+    <p class="scrub" id="statement"></p>
+    <dl class="numbers" id="numbers"></dl>
+  </section>
+
+  <!-- EXPERIENCE ------------------------------------------------------- -->
+  <section class="wrap sec" id="experience">
+    <div class="head">
+      <h2 class="display">Work <span class="line-text">experience</span></h2>
+      <button class="btn ink" id="expandAll" type="button" aria-expanded="false">Open all roles</button>
+    </div>
+    <ol class="jobs" id="jobs"></ol>
+
+    <div class="campus">
+      <h3 class="display mid">Campus leadership</h3>
+      <ul id="leadership"></ul>
+    </div>
+    <div class="campus">
+      <h3 class="display mid">Education and tools</h3>
+      <div class="edu" id="education"></div>
+    </div>
+  </section>
+
+  <!-- GAME ------------------------------------------------------------- -->
+  <section class="play" id="play" aria-labelledby="playTitle">
+    <canvas id="gameCanvas" tabindex="-1" aria-label="Table tennis game"></canvas>
+    <div class="score" id="score" hidden>
+      <div><span>You</span><b id="sYou">0</b></div><div><span>Site</span><b id="sSite">0</b></div>
+    </div>
+    <p class="call" id="call" role="status"></p>
+    <div class="play-tools" id="tools" hidden>
+      <button class="btn glass" id="mute" type="button" aria-pressed="false">Sound on</button>
+      <button class="btn glass" id="quit" type="button">Stop playing</button>
+    </div>
+    <div class="play-card" id="playCard">
+      <h2 class="display" id="playTitle">Fancy <span class="line-text">a game?</span></h2>
+      <p id="playText">First to five. Move your paddle with your mouse, finger or arrow keys. Hit the ball with the edge of the paddle to send it wide.</p>
+      <fieldset class="levels"><legend>Opponent</legend>
+        <label><input type="radio" name="level" value="easy"><span>Rec room</span></label>
+        <label><input type="radio" name="level" value="medium" checked><span>Club player</span></label>
+        <label><input type="radio" name="level" value="hard"><span>Team USA</span></label>
+      </fieldset>
+      <button class="btn red big" id="start" type="button">Play</button>
+    </div>
+  </section>
+
+  <!-- TROPHIES --------------------------------------------------------- -->
+  <section class="trophies" id="trophies" aria-labelledby="trophyTitle">
+    <div class="pin">
+      <div class="head wrap">
+        <h2 class="display" id="trophyTitle">Trophy <span class="line-text">shelf</span></h2>
+        <p>USA National Team athlete, July 2019 to August 2023.</p>
+      </div>
+      <ul class="shelf" id="shelf" tabindex="0" aria-label="Table tennis results"></ul>
+    </div>
+  </section>
+
+  <!-- OFF THE CLOCK ---------------------------------------------------- -->
+  <section class="wrap sec" id="about">
+    <div class="head"><h2 class="display">Off <span class="line-text">the clock</span></h2></div>
+    <div class="bento">
+      <article class="tile tt cut-br">
+        <!-- PHOTO: swap assets/paddle.jpg for a photo of Kylie playing -->
+        <img src="assets/paddle.jpg" alt="A red table tennis paddle about to meet the ball" loading="lazy" width="1400" height="1000">
+        <div><p class="tag">Played professionally</p><h3 class="display mid">Table tennis</h3><p>USA National Team athlete, Jul 2019 – Aug 2023</p></div>
+      </article>
+
+      <article class="tile snow cut-tl" id="snow">
+        <svg viewBox="0 0 500 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+          <path d="M0 250 90 170 150 205 250 95 330 180 390 140 500 235V420H0Z" fill="#3b74d1"/>
+          <path d="M250 95 290 137 262 130 244 148 222 126Z M390 140 418 164 398 160 380 168 368 156Z M90 170 114 184 94 186 76 182Z" fill="#fff"/>
+          <path d="M0 300Q130 245 270 285T500 262V420H0Z" fill="#fff"/>
+          <path id="carve" d="M392 270C300 285 455 312 350 326S185 336 262 358 330 392 190 412" fill="none" stroke="#1d57b8" stroke-width="5" stroke-linecap="round"/>
+          <g id="rider"><path d="M-17 9Q0 14 17 9" stroke="#111210" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M-7 7 -3-6 7 6M-3-6 2-20M1-16 14-11M1-16-12-9" stroke="#d3202f" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="4" cy="-27" r="6" fill="#111210"/></g>
+        </svg>
+        <div><p class="tag">Obsessed with</p><h3 class="display mid">Snowboarding</h3></div>
+      </article>
+
+      <article class="tile pickle cut-tr" id="pickle">
+        <svg viewBox="0 0 300 200" aria-hidden="true"><path d="M20 176H280" stroke="#111210" stroke-width="3"/><g class="pb"><circle cx="150" cy="140" r="34" fill="#f5e04a"/><g fill="#111210"><circle cx="150" cy="140" r="5"/><circle cx="133" cy="130" r="4.5"/><circle cx="167" cy="130" r="4.5"/><circle cx="133" cy="151" r="4.5"/><circle cx="167" cy="151" r="4.5"/><circle cx="150" cy="118" r="4"/><circle cx="150" cy="162" r="4"/></g></g></svg>
+        <div><p class="tag">Currently getting into</p><h3 class="display mid">Pickleball</h3></div>
+      </article>
+
+      <article class="tile past cut-bl">
+        <div class="past-top"><p class="tag">Past sports</p><p class="hint">Pick one to see its flight path</p></div>
+        <svg viewBox="0 0 700 220" aria-hidden="true"><path class="ground" d="M10 200H690"/><g id="props"></g><path id="arc" fill="none"/><circle id="arcBall" r="8"/></svg>
+        <div class="past-list" id="past"></div>
+      </article>
+
+      <article class="tile italian cut-br">
+        <div class="streak"><b class="display">450+</b><span>day Duolingo streak</span></div>
+        <div class="chat" aria-live="polite"><p class="say" id="it" lang="it"></p><p class="gloss" id="en"></p></div>
+        <div class="tile-foot"><p class="tag dark">Currently learning Italian</p><button class="btn ink" id="nextIt" type="button">Another phrase</button></div>
+      </article>
+
+      <article class="tile journal cut-tr">
+        <p class="tag dark">Daily ritual</p><h3 class="display mid">Journaling</h3>
+        <p class="prompt" id="prompt" aria-live="polite"></p>
+        <button class="btn ink" id="nextPrompt" type="button">New prompt</button>
+      </article>
+    </div>
+  </section>
+
+  <!-- TRAVEL ----------------------------------------------------------- -->
+  <section class="wrap sec" id="travel">
+    <div class="head"><h2 class="display">Places <span class="line-text">I've been</span></h2><p id="mapCount"></p></div>
+    <div class="map">
+      <svg id="world" viewBox="0 0 1200 564" role="img" aria-label="World map with visited countries highlighted"></svg>
+      <article class="place" id="place" aria-live="polite"></article>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Visited countries"></div>
+  </section>
+
+  <!-- CONTACT ---------------------------------------------------------- -->
+  <section class="contact" id="contact" aria-labelledby="contactTitle">
+    <img src="assets/table.jpg" alt="" loading="lazy" width="2000" height="1125">
+    <div>
+      <h2 class="display" id="contactTitle">Your <span class="line-text">serve</span></h2>
+      <p>If you want to talk about a role, a deal, a trip or a rematch, send me a note. I'd love to hear from you.</p>
+      <div class="row">
+        <a class="btn paper big" id="mail"></a>
+        <button class="btn glass big" id="copy" type="button">Copy email</button>
+        <a class="btn glass big" id="li" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn glass big" id="cv" target="_blank" rel="noopener" hidden>Resume</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>© <span id="yr">2026</span> Kylie Lam</p><p>San Francisco Bay Area</p>
+  <svg viewBox="0 0 1000 232" aria-hidden="true"><text x="2" y="226" textLength="994" lengthAdjust="spacingAndGlyphs">KYLIE LAM</text></svg>
+</footer>
+
+<noscript><p style="padding:24px">This site needs JavaScript. You can reach Kylie at kylieelamm@berkeley.edu.</p></noscript>
+<script src="content.js"></script>
+<script src="assets/vendor.js"></script>
+<script src="assets/world.js"></script>
+<script src="assets/table.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
